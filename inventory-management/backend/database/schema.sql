@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS inventory_management; USE inventory_management;
+CREATE TABLE IF NOT EXISTS products(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(140) NOT NULL,sku VARCHAR(60) NOT NULL UNIQUE,category VARCHAR(80) NOT NULL,quantity INT NOT NULL DEFAULT 0,price DECIMAL(12,2) NOT NULL DEFAULT 0,reorder_level INT NOT NULL DEFAULT 5,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+INSERT INTO products(name,sku,category,quantity,price,reorder_level) VALUES ('Wireless Mouse','ACC-001','Accessories',24,599,5),('USB-C Cable','ACC-002','Accessories',4,299,8);
